@@ -52,7 +52,7 @@ $give @p $(item_id)[$(components_command)] $(item_count)
 There are a few things to note here:
 
 ### syntax
-before running your macro function with the command for your item, you run a command with the following syntax: `function sntlibrary:list1/init {source:'<source>',target:'<target>',path:'<path>'}`. The variables here that I put in the angle brackets are the same used in the `/data get` command: `/data get (block <targetPos>|entity <target>|storage <target>) ...`.
+before running your macro function with the command for your item, you run a command with the following syntax: `function sntlibrary:list1/init {source:'<source>',target:'<target>',path:'<path>'}`. The variables here that I put in the angle brackets are the same used in the `/data get` command: `/data get (block <targetPos>|entity <target>|storage <target>) ...`. If you dont need a path, because the item data is surface level for some reason, put `path:''`
 
 Your macro function comes after this command, and since all the data of your item that this library extracted is stored in its storage, you run your function like so: `function your:function with storage get_components:extract`.
 
