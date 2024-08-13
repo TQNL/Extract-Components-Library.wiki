@@ -79,4 +79,4 @@ $execute unless items block ~ ~ ~ container.0 $(item_id)[$(components_command)] 
 ```
 
 ### Installation
-I will be uploading the releases to this GitHub repo, instead of to Modrinth like I normally do, you can download the zip, or find the releases on this page. After that, you can 
+I will be uploading the releases to this GitHub repo, instead of to Modrinth like I normally do, you can download the zip, or find the releases on this page. After that, you can just drag the folder inside the data folder to your data pack, so you can use this library in your data pack. I've included a credit.txt file, because I'm just like that ;)
